@@ -1,0 +1,59 @@
+/* Ensure the body and html take up the full height of the viewport */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.restaurant-detail {
+  padding: 20px;
+  background: url('./details-bg.jpg') no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.restaurant-name {
+  text-align: center;
+  color: #fff;
+  font-size: 2em;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+  font-family: 'Pacifico', cursive;
+}
+
+.detail-info {
+  line-height: 1.6;
+  font-size: 1.1em;
+  background: rgba(0, 0, 0, 0.678);
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 800px;
+  text-align: left;
+  margin-left: 500px;
+  font-family: 'Pacifico', cursive;
+}
+
+.detail-info p {
+  margin: 10px 0;
+}
+
+.detail-info strong {
+  color: #ffd700;
+  font-family: 'Pacifico', cursive;
+}
+
+.loading, .error {
+  text-align: center;
+  font-size: 1.2em;
+  color: #ff5722;
+  font-family: 'Pacifico', cursive;
+}
+
+.error {
+  color: #f44336;
+}

@@ -1,0 +1,232 @@
+/* General Container Styles */
+.restaurant-list {
+  padding: 20px;
+  background-color: #f8f8f8;
+  position: relative; /* Allows positioning of search button */
+  box-sizing: border-box; /* Ensure padding is included in total width */
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 2.5em;
+  font-family: 'Pacifico', cursive; /* Changed to cursive font */
+  font-weight: normal; /* Font weight might be adjusted for cursive fonts */
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Card Grid Styles */
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Card Styles */
+.card {
+  width: calc(25% - 20px);
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: row;
+  overflow: hidden;
+  height: 150px;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card-image {
+  width: 50%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-content {
+  width: 50%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card-content h2 {
+  font-size: 1.2em;
+  margin: 0;
+  color: #333;
+  font-family: 'Pacifico', cursive; /* Changed to cursive font */
+}
+
+.card-content p {
+  font-size: 1em;
+  color: #666;
+  margin: 5px 0;
+  font-family: 'Pacifico', cursive; /* Changed to cursive font */
+}
+
+/* Details Button Styles */
+.details-button {
+  margin-top: 15px;
+  padding: 10px 15px;
+  background-color: #ff5722;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 0.9em;
+  transition: background-color 0.3s ease;
+  font-family: 'Pacifico', cursive; /* Changed to cursive font */
+}
+
+.details-button:hover {
+  background-color: #e64a19;
+}
+
+.details-button:active {
+  background-color: #d84315;
+}
+
+/* Loading and Error Styles */
+.loading, .error {
+  text-align: center;
+  font-size: 1.2em;
+  color: #ff5722;
+  font-family: 'Pacifico', cursive; /* Changed to cursive font */
+}
+
+.error {
+  color: #f44336;
+}
+
+/* Pagination Styles */
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  flex-wrap: wrap; /* Wrap pagination controls on smaller screens */
+}
+
+.pagination button {
+  background-color: #ff5722;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  margin: 0 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: 'Pacifico', cursive; /* Changed to cursive font */
+}
+
+.pagination button:hover {
+  background-color: #e64a19;
+}
+
+.pagination button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  align-self: center;
+  margin: 0 10px;
+  font-size: 1em;
+  font-family: 'Pacifico', cursive; /* Changed to cursive font */
+}
+
+/* Responsive Styles */
+@media (max-width: 1200px) {
+  .card {
+    width: calc(33.333% - 20px);
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    width: calc(50% - 20px);
+  }
+
+  .card-content h2 {
+    font-size: 1em;
+  }
+
+  .card-content p {
+    font-size: 0.9em;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    width: calc(100% - 20px);
+  }
+
+  .card-image {
+    width: 100%;
+    height: auto;
+  }
+
+  .card-content {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .card-content h2 {
+    font-size: 0.9em;
+  }
+
+  .card-content p {
+    font-size: 0.8em;
+  }
+
+  .pagination button {
+    padding: 8px 15px;
+    font-size: 0.9em;
+  }
+}
+
+/* New styles for search button */
+.search-button {
+  position: absolute;
+  top: 20px; /* Adjusted to ensure it is visible */
+  right: 20px; /* Adjusted for spacing from the edge */
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #ff5722;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 1em;
+  transition: background-color 0.3s ease;
+  font-family: 'Pacifico', cursive; /* Changed to cursive font */
+}
+
+.search-button:hover {
+  background-color: #e64a19;
+}
+
+.search-button:active {
+  background-color: #d84315;
+}
+
+.search-button i {
+  margin-right: 8px;
+  font-size: 1.2em;
+}
